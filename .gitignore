@@ -1,0 +1,12 @@
+# Vivado build output
+vivado/build/
+*.jou
+*.log
+*.str
+
+# xsim scratch
+sim/xsim_work/
+sim/sim.vvp
+
+# stale nested duplicate of this repo (kept locally, not tracked)
+kv260-rv32-soc/
